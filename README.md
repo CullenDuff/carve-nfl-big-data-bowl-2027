@@ -53,3 +53,7 @@ The competition data can't be shared here.
 | `carve_notebook.R` | All of the analysis and figure code |
 | `figures/` | The final figures |
 | `data/` | Where the Kaggle files go (empty here) |
+
+## Contact
+
+Questions or thoughts? Email me at [cmduff07@gmail.com](mailto:cmduff07@gmail.com).
